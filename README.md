@@ -12,6 +12,10 @@ Entry for the [make.fun bounty "Fortune in One Breath"](https://make.fun/bounty/
 
 74 characters, one sentence. A second-person prophecy with two concrete 2026 artifacts — the scroll and the phone — and a turn at the end: what lasts is not the feed, but the one evening you set the phone aside and stayed.
 
+Gate check, verified locally: `main.py` writes 75 bytes (74 characters plus
+the trailing newline) to `entry.txt`, inside the sealed 1–80 character gate,
+UTF-8, a single line.
+
 ## How it runs
 
 `main.py` (Python standard library only) writes that one line to
